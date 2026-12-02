@@ -20,6 +20,8 @@ import certGenAISas from './assets/certifications/sas/generative-ai-using-sas.pn
 import certDataScienceStats from './assets/certifications/sas/introduction-to-data-science-statistical-methods.png';
 import certResponsibleAI from './assets/certifications/sas/responsible-innovation-and-trustworthy-ai.png';
 import certModernDataScience from './assets/certifications/sas/modern-data-science-with-sas-viya-workbench-unified.png';
+import certNasaPdf from './assets/certifications/nasa/galactic-problem-solver.pdf';
+import certNasaPreview from './assets/certifications/nasa/galactic-problem-solver.webp';
 import cvFile from './assets/cv/Leonel_dela_Cruz.pdf';
 
 const awsCertifications = [
@@ -277,7 +279,7 @@ function App() {
       .cert-simple-header,
       .aws-card,
       .sas-card,
-      .cisco-card,
+      .cert-card,
       .contact-text,
       .contact-buttons-grid
     `);
@@ -815,29 +817,59 @@ function App() {
           </div>
 
           {/* CISCO GRID */}
-          <div className="certs-grid-cisco">
-            <div className="cisco-card">
-              <div className="cisco-card-top">
-                <svg className="cisco-badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path strokeLinecap="round" strokeLinejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0zM18.75 10.5h.008v.008h-.008V10.5zM6.75 10.5h.008v.008h-.008V10.5z" /><path strokeLinecap="round" strokeLinejoin="round" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zM9 16.5v.75m6-.75v.75m-6-3.75h6" /></svg>
-                <span className="cisco-badge-label">Certification Badge</span>
+          <div className="cert-card-grid">
+            <div className="cert-card">
+              <div className="cert-card-top">
+                <svg className="cert-badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path strokeLinecap="round" strokeLinejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0zM18.75 10.5h.008v.008h-.008V10.5zM6.75 10.5h.008v.008h-.008V10.5z" /><path strokeLinecap="round" strokeLinejoin="round" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zM9 16.5v.75m6-.75v.75m-6-3.75h6" /></svg>
+                <span className="cert-badge-label">Certification Badge</span>
               </div>
-              <div className="cisco-card-bottom">
-                <div className="cisco-check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
-                <div className="cisco-card-text"><h4>Fundamentals of Switching, Routing, and Wireless Networking</h4><p>Cisco Networking Academy</p></div>
+              <div className="cert-card-bottom">
+                <div className="cert-check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div className="cert-card-text"><h4>Fundamentals of Switching, Routing, and Wireless Networking</h4><p>Cisco Networking Academy</p></div>
               </div>
             </div>
 
-            <div className="cisco-card">
-              <div className="cisco-card-top">
-                <svg className="cisco-badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path strokeLinecap="round" strokeLinejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0zM18.75 10.5h.008v.008h-.008V10.5zM6.75 10.5h.008v.008h-.008V10.5z" /><path strokeLinecap="round" strokeLinejoin="round" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zM9 16.5v.75m6-.75v.75m-6-3.75h6" /></svg>
-                <span className="cisco-badge-label">Certification Badge</span>
+            <div className="cert-card">
+              <div className="cert-card-top">
+                <svg className="cert-badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path strokeLinecap="round" strokeLinejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0zM18.75 10.5h.008v.008h-.008V10.5zM6.75 10.5h.008v.008h-.008V10.5z" /><path strokeLinecap="round" strokeLinejoin="round" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zM9 16.5v.75m6-.75v.75m-6-3.75h6" /></svg>
+                <span className="cert-badge-label">Certification Badge</span>
               </div>
-              <div className="cisco-card-bottom">
-                <div className="cisco-check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
-                <div className="cisco-card-text"><h4>Introduction to Networks</h4><p>Cisco Networking Academy</p></div>
+              <div className="cert-card-bottom">
+                <div className="cert-check-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <div className="cert-card-text"><h4>Introduction to Networks</h4><p>Cisco Networking Academy</p></div>
               </div>
             </div>
           </div>
+
+          <section className="nasa-certifications" aria-labelledby="nasa-certifications-title">
+            <div className="cert-simple-header">
+              <h4 id="nasa-certifications-title">NASA Space Apps Challenge</h4>
+            </div>
+
+            <div className="cert-card-grid">
+              <article className="cert-card">
+                <div className="cert-card-top">
+                  <img src={certNasaPreview} alt="" className="nasa-cert-preview" loading="lazy" />
+                  <span className="cert-badge-label">Participation Certificate</span>
+                </div>
+                <div className="cert-card-bottom">
+                  <div className="cert-card-text">
+                    <h5>Galactic Problem Solver</h5>
+                    <p>November 14?15, 2026</p>
+                    <a
+                      href={certNasaPdf}
+                      className="btn btn-accent nasa-cert-link"
+                      target="_blank"
+                      rel="noreferrer"
+                      aria-label="View PDF of the Galactic Problem Solver certificate (opens in a new tab)"
+                    >
+                      View PDF
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
 
         </div>
       </section>
