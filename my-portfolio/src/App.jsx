@@ -1,5 +1,6 @@
 import './App.css'
 import { useState, useEffect } from 'react'
+import englishLearningImage from './assets/images/english-learning.png';
 import educationImage from './assets/images/ImagenUni.png';
 import imageWeb from './assets/images/ImageWeb.png';
 import imageDataAnalysis from './assets/images/AnalisisDatos4.png';
@@ -588,6 +589,23 @@ function App() {
           </div>
 
           <div className="projects-grid">
+
+            <div className="project-card">
+              <div className="project-img-container">
+                <img src={englishLearningImage} alt="English Learning dashboard with grammar, vocabulary and verb practice" loading="lazy" />
+              </div>
+              <div className="project-content">
+                <h4>English Learning</h4>
+                <p>Practice English with illustrated vocabulary cards, verb drills, short readings and a daily study routine.</p>
+                <div className="project-tags">
+                  <span>Next.js</span>
+                  <span>TypeScript</span>
+                  <span>Prisma</span>
+                  <span>PostgreSQL</span>
+                </div>
+                <a className="btn btn-accent" style={{ marginTop: '1rem' }} href="https://english-learning-app-tan-nine.vercel.app/" target="_blank" rel="noopener noreferrer">Visit app</a>
+              </div>
+            </div>
 
             {/* PROJECT 1: LARAVEL */}
             <div className="project-card">
