@@ -1776,6 +1776,14 @@ body, html {
   transition: transform 0.75s var(--motion-smooth), filter 0.45s ease;
 }
 
+.mobile-project-preview {
+  background: #101f32;
+}
+
+.mobile-project-preview img {
+  object-fit: contain;
+}
+
 .project-card:hover .project-img-container img {
   transform: scale(1.08) rotate(0.6deg); 
   filter: saturate(1.08) contrast(1.04);

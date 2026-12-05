@@ -1,6 +1,8 @@
 import './App.css'
 import { useState, useEffect } from 'react'
 import englishLearningImage from './assets/images/english-learning.png';
+import appMobileImage from './assets/images/appmobile-habits.webp';
+import mapaAppImage from './assets/images/mapaapp-context.webp';
 import educationImage from './assets/images/ImagenUni.png';
 import imageWeb from './assets/images/ImageWeb.png';
 import imageDataAnalysis from './assets/images/AnalisisDatos4.png';
@@ -24,6 +26,25 @@ import certModernDataScience from './assets/certifications/sas/modern-data-scien
 import certNasaPdf from './assets/certifications/nasa/galactic-problem-solver.pdf';
 import certNasaPreview from './assets/certifications/nasa/galactic-problem-solver.webp';
 import cvFile from './assets/cv/Leonel_dela_Cruz.pdf';
+
+const mobileProjects = [
+  {
+    title: 'AppMobile',
+    description: 'Plan daily habits, track progress with timers, and see streaks and statistics. Log habit progress offline and sync it when the connection returns.',
+    image: appMobileImage,
+    alt: 'AppMobile habit creation form and progress statistics',
+    technologies: ['Ionic', 'Angular', 'Capacitor', 'PHP', 'SQLite', 'GraphQL'],
+    repository: 'https://github.com/Leonel-Flores1704/Accountability-Partner-',
+  },
+  {
+    title: 'MapaApp',
+    description: 'Explore an interactive map that adapts to location permissions, connectivity, and distance from a reference zone. Shake the phone to refresh its location.',
+    image: mapaAppImage,
+    alt: 'MapaApp terrain map of Durango and live accelerometer readings',
+    technologies: ['Ionic', 'Angular', 'Capacitor', 'FastAPI', 'Leafmap'],
+    repository: 'https://github.com/Leonel-Flores1704/mapa-contextual-app',
+  },
+];
 
 const awsCertifications = [
   {
@@ -606,6 +627,23 @@ function App() {
                 <a className="btn btn-accent" style={{ marginTop: '1rem' }} href="https://english-learning-app-tan-nine.vercel.app/" target="_blank" rel="noopener noreferrer">Visit app</a>
               </div>
             </div>
+
+            {mobileProjects.map(({ title, description, image, alt, technologies, repository }) => (
+              <article className="project-card" key={title}>
+                <div className="project-img-container mobile-project-preview">
+                  <img src={image} alt={alt} loading="lazy" />
+                </div>
+                <div className="project-content">
+                  <h4>{title}</h4>
+                  <p>{description}</p>
+                  <div className="project-tags">
+                    {technologies.map((technology) => <span key={technology}>{technology}</span>)}
+                  </div>
+                  <a className="btn btn-accent" href={repository} target="_blank" rel="noopener noreferrer"
+                    aria-label={`View ${title} source on GitHub`}>View source</a>
+                </div>
+              </article>
+            ))}
 
             {/* PROJECT 1: LARAVEL */}
             <div className="project-card">
