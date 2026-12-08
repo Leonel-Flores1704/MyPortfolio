@@ -1,6 +1,7 @@
 import './App.css'
 import { useState, useEffect } from 'react'
 import englishLearningImage from './assets/images/english-learning.png';
+import luxeStaysImage from './assets/images/luxestays.webp';
 import appMobileImage from './assets/images/appmobile-habits.webp';
 import mapaAppImage from './assets/images/mapaapp-context.webp';
 import educationImage from './assets/images/ImagenUni.png';
@@ -27,12 +28,21 @@ import certNasaPdf from './assets/certifications/nasa/galactic-problem-solver.pd
 import certNasaPreview from './assets/certifications/nasa/galactic-problem-solver.webp';
 import cvFile from './assets/cv/Leonel_dela_Cruz.pdf';
 
-const mobileProjects = [
+const projectsWithSource = [
+  {
+    title: 'LuxeStays — Hotel Management System',
+    description: 'Manage room availability, reservations, rates, payments, and electronic invoicing across multiple hotels. A Next.js dashboard connects seven services in a service-oriented architecture (SOA).',
+    image: luxeStaysImage,
+    alt: 'LuxeStays homepage introducing its hotel reservation platform',
+    technologies: ['Next.js', 'TypeScript', 'GraphQL', 'RabbitMQ', 'Prisma', 'MySQL'],
+    repository: 'https://github.com/Leonel-Flores1704/LuxeStays',
+  },
   {
     title: 'AppMobile',
     description: 'Plan daily habits, track progress with timers, and see streaks and statistics. Log habit progress offline and sync it when the connection returns.',
     image: appMobileImage,
     alt: 'AppMobile habit creation form and progress statistics',
+    mobilePreview: true,
     technologies: ['Ionic', 'Angular', 'Capacitor', 'PHP', 'SQLite', 'GraphQL'],
     repository: 'https://github.com/Leonel-Flores1704/Accountability-Partner-',
   },
@@ -41,6 +51,7 @@ const mobileProjects = [
     description: 'Explore an interactive map that adapts to location permissions, connectivity, and distance from a reference zone. Shake the phone to refresh its location.',
     image: mapaAppImage,
     alt: 'MapaApp terrain map of Durango and live accelerometer readings',
+    mobilePreview: true,
     technologies: ['Ionic', 'Angular', 'Capacitor', 'FastAPI', 'Leafmap'],
     repository: 'https://github.com/Leonel-Flores1704/mapa-contextual-app',
   },
@@ -628,9 +639,9 @@ function App() {
               </div>
             </div>
 
-            {mobileProjects.map(({ title, description, image, alt, technologies, repository }) => (
+            {projectsWithSource.map(({ title, description, image, alt, mobilePreview, technologies, repository }) => (
               <article className="project-card" key={title}>
-                <div className="project-img-container mobile-project-preview">
+                <div className={`project-img-container${mobilePreview ? ' mobile-project-preview' : ''}`}>
                   <img src={image} alt={alt} loading="lazy" />
                 </div>
                 <div className="project-content">
