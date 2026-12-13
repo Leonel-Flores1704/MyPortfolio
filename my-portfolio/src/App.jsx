@@ -12,7 +12,8 @@ import imageWebVentas from './assets/images/Ecomerce.png';
 import imageModeloPrediccion from './assets/images/ModeloPrediccion.png';
 import imgchat from './assets/images/chatbotIMG.jpg';
 import imageSoftwareEngineering from './assets/images/imagenProgr.png';
-import ImageJuego from './assets/images/imagenJuego.png';
+import nightmareGameplay from './assets/media/nightmare-in-iss-gameplay.mp4';
+import nightmarePoster from './assets/media/nightmare-in-iss-poster.webp';
 /* --- CERTIFICATION IMPORTS --- */
 import certCloudArch from './assets/certifications/aws/aws-academy-graduate-cloud-architecting-training-ba.png';
 import certCloudFound from './assets/certifications/aws/aws-academy-graduate-cloud-foundations-training-bad.png';
@@ -744,16 +745,25 @@ function App() {
               </div>
             </div>
 
-            {/* PROJECT 5: GODOT GAME */}
-            <div className="project-card">
-              <div className="project-img-container">
-                <img src={ImageJuego} alt="Godot game" />
+            <article className="project-card">
+              <div className="project-img-container project-gameplay">
+                <video
+                  controls
+                  playsInline
+                  preload="none"
+                  poster={nightmarePoster}
+                  aria-label="Nightmare in ISS gameplay showing the astronaut moving through the dark corridor with a flashlight"
+                >
+                  <source src={nightmareGameplay} type="video/mp4" />
+                  <a href={nightmareGameplay}>Watch the gameplay clip</a>
+                </video>
               </div>
               <div className="project-content">
-                <h4>Godot Video Game</h4>
+                <h4>Nightmare in ISS</h4>
                 <p>
-                  2D video game developed with Godot Engine. It implements custom physics mechanics,
-                  interactive level design, and deadly enemies.
+                  A seven-chapter 2D survival game set aboard a damaged space station. Explore a blackout
+                  with a battery-powered flashlight, repair life support, and face aliens that investigate
+                  gunshots and thrown stones.
                 </p>
                 <div className="project-tags">
                   <span>Godot</span>
@@ -761,7 +771,7 @@ function App() {
                   <span>2D Game</span>
                 </div>
               </div>
-            </div>
+            </article>
 
           </div>
         </div>
