@@ -1,5 +1,5 @@
 import './App.css'
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import englishLearningImage from './assets/images/english-learning.png';
 import luxeStaysImage from './assets/images/luxestays.webp';
 import appMobileImage from './assets/images/appmobile-habits.webp';
@@ -184,6 +184,45 @@ function TechCarousel({ technologies, direction }) {
   );
 }
 
+
+function NightmareGameplay() {
+  const videoRef = useRef(null);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!('IntersectionObserver' in window)) return;
+
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.intersectionRatio < 0.5) {
+        video.pause();
+      } else if (!reducedMotion.matches) {
+        video.play().catch(() => {
+          // The native controls remain available if the browser blocks playback.
+        });
+      }
+    }, { threshold: 0.5 });
+
+    observer.observe(video);
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <video
+      ref={videoRef}
+      controls
+      loop
+      muted
+      playsInline
+      preload="none"
+      poster={nightmarePoster}
+      aria-label="Nightmare in ISS gameplay showing the astronaut moving through the dark corridor with a flashlight"
+    >
+      <source src={nightmareGameplay} type="video/mp4" />
+      <a href={nightmareGameplay}>Watch the gameplay clip</a>
+    </video>
+  );
+}
 
 function App() {
   const [activeSection, setActiveSection] = useState('home');
@@ -747,16 +786,7 @@ function App() {
 
             <article className="project-card">
               <div className="project-img-container project-gameplay">
-                <video
-                  controls
-                  playsInline
-                  preload="none"
-                  poster={nightmarePoster}
-                  aria-label="Nightmare in ISS gameplay showing the astronaut moving through the dark corridor with a flashlight"
-                >
-                  <source src={nightmareGameplay} type="video/mp4" />
-                  <a href={nightmareGameplay}>Watch the gameplay clip</a>
-                </video>
+                <NightmareGameplay />
               </div>
               <div className="project-content">
                 <h4>Nightmare in ISS</h4>
