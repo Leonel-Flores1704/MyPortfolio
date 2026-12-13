@@ -1789,6 +1789,24 @@ body, html {
   object-fit: contain;
 }
 
+.project-play {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-inline: 18px;
+  background-color: #0369a1;
+}
+
+.project-play:hover {
+  background-color: #075985;
+}
+
+.project-play-requirement {
+  text-transform: none;
+  font-size: 0.75rem;
+}
+
 .mobile-project-preview {
   background: #101f32;
 }

@@ -800,6 +800,11 @@ function App() {
                   <span>GDScript</span>
                   <span>2D Game</span>
                 </div>
+                <a className="btn btn-accent project-play" href={`${import.meta.env.BASE_URL}games/nightmare-in-iss/`}
+                  aria-label="Jugar" aria-describedby="nightmare-keyboard">
+                  <span lang="es">Jugar</span>
+                  <span className="project-play-requirement" id="nightmare-keyboard">Keyboard required</span>
+                </a>
               </div>
             </article>
 
