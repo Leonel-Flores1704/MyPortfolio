@@ -216,7 +216,7 @@ function NightmareGameplay() {
       playsInline
       preload="none"
       poster={nightmarePoster}
-      aria-label="Nightmare in ISS gameplay showing the flashlight, the maintenance shortcut, and the exterior walkway"
+      aria-label="Nightmare in ISS gameplay showing the flashlight, the maintenance shortcut, the exterior walkway, the alien fight, and the escape pod launch"
     >
       <source src={nightmareGameplay} type="video/mp4" />
       <a href={nightmareGameplay}>Watch the gameplay clip</a>
